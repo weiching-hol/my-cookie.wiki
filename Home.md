@@ -13,4 +13,5 @@
     3. [Module Index](/py-modindex.html)
     4. [Generating the API reference](./Generating-the-API-Reference)
 4. [Contributing](./Contributing)
+4. [Testing](./Testing)
 
